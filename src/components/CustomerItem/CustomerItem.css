@@ -1,0 +1,63 @@
+.customer-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 30px;
+    margin-bottom: 25px;
+    background-color: #fff;
+    /* İnce ve zarif elips çerçeve */
+    border: 2px solid #f1e9db; 
+    border-radius: 80px; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    position: relative;
+    min-height: 10px;
+}
+
+.customer-info {
+    display: flex;
+
+    align-items: center;
+    margin-left: 10px;
+}
+
+.customer-avatar {
+    /* Resimdeki gibi büyük ve net daire profil */
+    width: 60px; 
+    height: 60px;
+    border-radius: 50%;
+    border: 3px solid #7d5008;
+    object-fit: cover;
+    background-color: #dcb9b9;
+}
+
+.customer-name {
+    margin-top: 8px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #333;
+    padding: 15px;
+    /* İsmi resmin altında ortalamak için */
+    text-align: right;
+}
+
+.delete-button {
+    background-color: #ff6b6b;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    transition: all 0.2s ease;
+    /* Butonu biraz sağa yaslamak için */
+    margin-right: 15px;
+}
+
+.delete-button:hover {
+    background-color: #fa5252;
+    transform: scale(1.05);
+}

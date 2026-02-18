@@ -1,0 +1,31 @@
+.customer-list {
+  list-style: none;
+  padding: 0;
+}
+
+.customer-item {
+  display: flex;
+  justify-content: space-between; /* İsim ve butonu iki uca yaslar */
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.delete-button {
+  background-color: #ff4d4d; /* Belirgin kırmızı bir renk */
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.delete-button:hover {
+  background-color: #cc0000;
+  transform: scale(1.1);
+}
+
+.delete-button i {
+  font-size: 1.2rem; /* İkonun boyutunu netleştirir */
+}

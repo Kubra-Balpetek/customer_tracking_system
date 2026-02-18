@@ -1,0 +1,55 @@
+/* CustomerForm.css */
+
+.customer-form {
+    display: flex;
+    gap: 12px;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.customer-input {
+    flex: 1; /* Input'un tüm boşluğu kaplamasını sağlar */
+    padding: 12px 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 18px;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease; /* Odaklanma efekti için yumuşak geçiş */
+}
+
+.customer-input:focus {
+    border-color: #007bff; /* Mavi bir odak çerçevesi */
+    background-color: #fff;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.2);
+}
+
+.customer-form button {
+    background-color: #28a745; /* Modern bir yeşil tonu */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0 16px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s active;
+}
+
+.customer-form button:hover {
+    transform: scale(1.05);
+    background-color: #218838; /* Üzerine gelince biraz koyulaşır */
+}
+
+.customer-form button:active {
+    transform: scale(0.95); /* Tıklandığında küçük bir basılma hissi */
+}
+
+/* İkonun ortalanması için */
+.customer-form button i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
